@@ -13,5 +13,7 @@ The user interface is fairly simple. At the top left, there is a Button, "New Ga
 If the snake runs into the edge of the screen or into itself, the game will end and the user will be notified that the game is over.
 
 ## Software Architecture
+![SnakeGameUML](https://github.com/emmalu00/snake-game/assets/106994328/65c58680-e104-41dc-af8d-9dfb794a84a5)
+
 The software architecture can also be found in the _**SnakeGameUML.pdf**_ file.
 See the [Coding Requirements](https://github.com/emmalu00/snake-game/wiki/Coding-Requirements) page for more information.

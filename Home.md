@@ -6,9 +6,11 @@ This project was developed in Visual Studio using Window Forms.
 
 ![image](https://github.com/emmalu00/snake-game/assets/106994328/5cf10786-eb2c-46c2-930b-006df79427e3)
 
-The user interface is fairly simple. At the top, there is a Button, "New Game" to start a new game. Clicking this button will start a new game, with a snake of size 2 in the center and started automatically (the snake starts moving upward on its own). The user will be able to control the direction of the snake using the arrow keys. If the snake runs into the edge of the screen or into itself, the game will end and the user will be notified.
+The user interface is fairly simple. At the top left, there is a Button, "New Game" to start a new game. Clicking this button will start a new game, with a snake of size 2 in the center and started automatically (the snake starts moving upward on its own). The user will be able to control the direction of the snake using the arrow keys. A Label at the top right keeps track of the score. The score correlates to the size of the snake. 
 
 ![image](https://github.com/emmalu00/snake-game/assets/106994328/356f5ba4-911c-4aa8-80f8-36647f54fb0a)
+
+If the snake runs into the edge of the screen or into itself, the game will end and the user will be notified that the game is over.
 
 ## Software Architecture
 The software architecture can also be found in the _**SnakeGameUML.pdf**_ file.
